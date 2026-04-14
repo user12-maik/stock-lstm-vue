@@ -1,0 +1,7 @@
+{
+  "name": "stock-vue-frontend",
+  "version": "1.0.0",
+  "scripts": {
+    "build": "echo 'Vue 前端构建成功（占位符）'"
+  }
+}
